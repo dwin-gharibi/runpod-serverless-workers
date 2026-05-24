@@ -1,0 +1,15 @@
+[submodule "runpod-animatediff"]
+	path = runpod-animatediff
+	url = https://github.com/dwin-gharibi/runpod-animatediff
+[submodule "runpod-controlnet"]
+	path = runpod-controlnet
+	url = https://github.com/dwin-gharibi/runpod-controlnet
+[submodule "runpod-flux"]
+	path = runpod-flux
+	url = https://github.com/dwin-gharibi/runpod-flux
+[submodule "runpod-sdxl"]
+	path = runpod-sdxl
+	url = https://github.com/dwin-gharibi/runpod-sdxl
+[submodule "runpod-svd"]
+	path = runpod-svd
+	url = https://github.com/dwin-gharibi/runpod-svd
