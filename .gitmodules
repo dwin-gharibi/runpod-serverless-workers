@@ -34,3 +34,30 @@
 [submodule "runpod-whisper"]
 	path = runpod-whisper
 	url = https://github.com/dwin-gharibi/runpod-whisper
+[submodule "runpod-clip"]
+	path = runpod-clip
+	url = https://github.com/dwin-gharibi/runpod-clip
+[submodule "runpod-depth"]
+	path = runpod-depth
+	url = https://github.com/dwin-gharibi/runpod-depth
+[submodule "runpod-face"]
+	path = runpod-face
+	url = https://github.com/dwin-gharibi/runpod-face
+[submodule "runpod-image-tag"]
+	path = runpod-image-tag
+	url = https://github.com/dwin-gharibi/runpod-image-tag
+[submodule "runpod-mediapipe"]
+	path = runpod-mediapipe
+	url = https://github.com/dwin-gharibi/runpod-mediapipe
+[submodule "runpod-realesrgan"]
+	path = runpod-realesrgan
+	url = https://github.com/dwin-gharibi/runpod-realesrgan
+[submodule "runpod-rembg"]
+	path = runpod-rembg
+	url = https://github.com/dwin-gharibi/runpod-rembg
+[submodule "runpod-sam"]
+	path = runpod-sam
+	url = https://github.com/dwin-gharibi/runpod-sam
+[submodule "runpod-yolo"]
+	path = runpod-yolo
+	url = https://github.com/dwin-gharibi/runpod-yolo
