@@ -100,3 +100,6 @@
 [submodule "runpod-zero-shot"]
 	path = runpod-zero-shot
 	url = https://github.com/dwin-gharibi/runpod-zero-shot
+[submodule "runpod-ffmpeg"]
+	path = runpod-ffmpeg
+	url = https://github.com/dwin-gharibi/runpod-ffmpeg
