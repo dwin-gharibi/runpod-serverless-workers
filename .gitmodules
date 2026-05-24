@@ -13,3 +13,24 @@
 [submodule "runpod-svd"]
 	path = runpod-svd
 	url = https://github.com/dwin-gharibi/runpod-svd
+[submodule "runpod-bark"]
+	path = runpod-bark
+	url = https://github.com/dwin-gharibi/runpod-bark
+[submodule "runpod-deepfilternet"]
+	path = runpod-deepfilternet
+	url = https://github.com/dwin-gharibi/runpod-deepfilternet
+[submodule "runpod-demucs"]
+	path = runpod-demucs
+	url = https://github.com/dwin-gharibi/runpod-demucs
+[submodule "runpod-diarize"]
+	path = runpod-diarize
+	url = https://github.com/dwin-gharibi/runpod-diarize
+[submodule "runpod-musicgen"]
+	path = runpod-musicgen
+	url = https://github.com/dwin-gharibi/runpod-musicgen
+[submodule "runpod-tts"]
+	path = runpod-tts
+	url = https://github.com/dwin-gharibi/runpod-tts
+[submodule "runpod-whisper"]
+	path = runpod-whisper
+	url = https://github.com/dwin-gharibi/runpod-whisper
