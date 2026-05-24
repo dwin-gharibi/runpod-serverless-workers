@@ -79,3 +79,24 @@
 [submodule "runpod-trocr"]
 	path = runpod-trocr
 	url = https://github.com/dwin-gharibi/runpod-trocr
+[submodule "runpod-llm"]
+	path = runpod-llm
+	url = https://github.com/dwin-gharibi/runpod-llm
+[submodule "runpod-ner"]
+	path = runpod-ner
+	url = https://github.com/dwin-gharibi/runpod-ner
+[submodule "runpod-sbert"]
+	path = runpod-sbert
+	url = https://github.com/dwin-gharibi/runpod-sbert
+[submodule "runpod-summarize"]
+	path = runpod-summarize
+	url = https://github.com/dwin-gharibi/runpod-summarize
+[submodule "runpod-translate"]
+	path = runpod-translate
+	url = https://github.com/dwin-gharibi/runpod-translate
+[submodule "runpod-vlm"]
+	path = runpod-vlm
+	url = https://github.com/dwin-gharibi/runpod-vlm
+[submodule "runpod-zero-shot"]
+	path = runpod-zero-shot
+	url = https://github.com/dwin-gharibi/runpod-zero-shot
