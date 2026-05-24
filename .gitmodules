@@ -61,3 +61,21 @@
 [submodule "runpod-yolo"]
 	path = runpod-yolo
 	url = https://github.com/dwin-gharibi/runpod-yolo
+[submodule "runpod-donut"]
+	path = runpod-donut
+	url = https://github.com/dwin-gharibi/runpod-donut
+[submodule "runpod-easyocr-main"]
+	path = runpod-easyocr-main
+	url = https://github.com/dwin-gharibi/runpod-easyocr-main
+[submodule "runpod-marker"]
+	path = runpod-marker
+	url = https://github.com/dwin-gharibi/runpod-marker
+[submodule "runpod-paddleocr"]
+	path = runpod-paddleocr
+	url = https://github.com/dwin-gharibi/runpod-paddleocr
+[submodule "runpod-pdf-extract"]
+	path = runpod-pdf-extract
+	url = https://github.com/dwin-gharibi/runpod-pdf-extract
+[submodule "runpod-trocr"]
+	path = runpod-trocr
+	url = https://github.com/dwin-gharibi/runpod-trocr
